@@ -82,8 +82,18 @@ sealed class SetupWindow : Window
         return Page(L("把知了装到这台电脑"), L("装好后在开始菜单和任务栏右下角找到它。不需要管理员权限。"),
             Card(Ui.Stack(16, Ui.Check(L("在开始菜单里放一个入口"), startMenu, v => startMenu = v),
                 Ui.Stack(0, Ui.Check(L("开机时启动知了"), autoStart, v => autoStart = v), autoStartHelp))),
-            Footer(Ui.Row(8, Ui.Icon(Icons.Lock, 14, Palette.Secondary), where), Ui.Button(L("安装"), Start, Ui.Kind.Primary, height: 44)));
+            Footer(Ui.Row(8, Ui.Icon(Icons.Lock, 14, Palette.Secondary), where), Ui.Button(L("安装"), Start, Ui.Kind.Primary, height: 44)), language: LanguageChoice());
     }
+
+    FrameworkElement LanguageChoice() => Ui.Choice([("es", "Español"), ("en", "English")], Strings.Language, code =>
+    {
+        var settings = AppSettings.Load();
+        settings.UiLanguage = code;
+        settings.Save();
+        Strings.Load(Bundled.Strings, code);
+        Title = L("安装知了");
+        Render();
+    }, width: 130);
 
     FrameworkElement UninstallPage()
     {
@@ -176,9 +186,10 @@ sealed class SetupWindow : Window
         return dock;
     }
 
-    static FrameworkElement Page(string title, string text, UIElement? card, FrameworkElement? footer, bool logo = true)
+    static FrameworkElement Page(string title, string text, UIElement? card, FrameworkElement? footer, bool logo = true, FrameworkElement? language = null)
     {
         var s = new StackPanel { Margin = new Thickness(40, 36, 40, 32) };
+        if (language is not null) { language.HorizontalAlignment = HorizontalAlignment.Right; s.Children.Add(language); }
         if (logo) { var icon = AppIcon.Small(48); icon.HorizontalAlignment = HorizontalAlignment.Left; icon.Margin = new Thickness(0, 0, 0, 18); s.Children.Add(icon); }
         s.Children.Add(Ui.Text(title, 26, Palette.Ink, FontWeights.Bold));
         var p = Ui.Text(text, 14, Palette.Secondary);

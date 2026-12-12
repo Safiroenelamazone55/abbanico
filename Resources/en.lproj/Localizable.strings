@@ -443,7 +443,7 @@
 
 /* ListenPill */
 "开始听" = "Start listening";
-"知了" = "Cicada";
+"知了" = "Abbanico";
 "会议已自动结束" = "Meeting ended by itself";
 "显示字幕条" = "Show Subtitle Bar";
 "显示实时纪要" = "Show Live Notes";
@@ -1048,8 +1048,8 @@
 "更新包无效" = "The update package is invalid";
 
 /* Updates */
-"知了有新版本 %@" = "Cicada %@ is available";
-"点按安装，完成后自动重新打开" = "Click to install. Cicada reopens when it's done.";
+"知了有新版本 %@" = "Abbanico %@ is available";
+"点按安装，完成后自动重新打开" = "Click to install. Abbanico reopens when it's done.";
 "刚刚查过" = "checked now";
 "%lld 分钟前查过" = "checked %lld min ago";
 "%lld 小时前查过" = "checked %lld h ago";
@@ -1375,7 +1375,7 @@
 "分享得太频繁了，请稍后再试。" = "Too many shares just now. Try again later.";
 "敏感内容检查暂时不可用，没有检查就不会分享。请稍后再试。" = "The check for sensitive content is unavailable right now, and nothing is shared unchecked. Try again later.";
 "分享功能暂时关闭了。" = "Sharing is turned off for now.";
-"请先更新知了。" = "Update Cicada first.";
+"请先更新知了。" = "Update Abbanico first.";
 "这场会议太长，可以只分享纪要。" = "This meeting is too long. You can share just the notes.";
 "连不上 cicada.indaloop.app，请检查网络。" = "Can't reach cicada.indaloop.app. Check your connection.";
 "服务器出了问题，请稍后再试。" = "Something went wrong on the server. Try again later.";
@@ -1449,14 +1449,14 @@
 /* FolderExport */
 "会后存一份" = "After the meeting";
 "纪要没存到文件夹" = "Notes weren't saved to the folder";
-"知了没有权限写入 %@。点按去设置" = "Cicada isn't allowed to write to %@. Click to open Settings";
+"知了没有权限写入 %@。点按去设置" = "Abbanico isn't allowed to write to %@. Click to open Settings";
 "上次存于 %@ · %@" = "Last saved %@ · %@";
 "存到文件夹" = "Save to folder";
 "纪要和文字记录存成 Markdown；文件夹同步到哪，内容就到哪" = "Notes and transcript as Markdown; wherever the folder syncs, they go too";
 "位置" = "Location";
 "以前的会议" = "Earlier meetings";
 "还有 %lld 场没存" = "%lld not saved yet";
-"正在确认能写入 %@…" = "Checking Cicada can write to %@…";
+"正在确认能写入 %@…" = "Checking Abbanico can write to %@…";
 "Obsidian 库" = "Obsidian vault";
 "更改…" = "Change…";
 "也存一份" = "Save them too";

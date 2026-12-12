@@ -1,4 +1,4 @@
-> **abbanico** está basado en [Cicada](https://github.com/wquguru/cicada), de wquguru, con licencia Apache-2.0 (ver `LICENSE`). Cambios propios: ninguno todavía.
+> **abbanico** está basado en [Cicada](https://github.com/wquguru/cicada), de wquguru, con licencia Apache-2.0 (ver `LICENSE`). Cambios propios (solo Windows): interfaz en español con selector Español / English desde la instalación, nombre visible «Abbanico», y actualizaciones desde este repositorio.
 
 <p align="center">
   <img src="docs/icon.png" width="128" height="128" alt="Cicada icon">
