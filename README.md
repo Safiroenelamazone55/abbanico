@@ -1,3 +1,5 @@
+> **abbanico** está basado en [Cicada](https://github.com/wquguru/cicada), de wquguru, con licencia Apache-2.0 (ver `LICENSE`). Cambios propios: ninguno todavía.
+
 <p align="center">
   <img src="docs/icon.png" width="128" height="128" alt="Cicada icon">
 </p>
